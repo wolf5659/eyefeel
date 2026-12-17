@@ -1,0 +1,27 @@
+.business-main{position:relative;z-index:2;width:min(100%,1200px);margin:auto;padding:20px clamp(16px,4vw,42px) 110px}
+.business-main [lang="ar"]{font-family:Tajawal,Tahoma,Arial,sans-serif;line-height:1.9;letter-spacing:normal}
+.business-tagline{margin:14px 0 0;font-size:clamp(19px,2vw,25px);color:#ead7b9}
+.business-arabic-title{font-size:clamp(25px,3vw,36px);font-weight:700;color:#f3d6a1;margin:22px 0 0}
+.business-panel{padding:clamp(22px,3.6vw,40px);margin-bottom:26px;border:1px solid #bc924e;border-radius:12px;background:linear-gradient(145deg,#2f130df5,#110907fa 65%);box-shadow:0 15px 40px #0008,inset 0 0 0 4px #d4a65113;font-size:clamp(19px,1.8vw,23px);line-height:1.55}
+.business-panel p{margin:0 0 16px;color:#f0e3d0}
+.business-panel h2{margin:0 0 12px;font:700 clamp(21px,2.1vw,27px)/1.4 "Cinzel Decorative",Georgia,serif;color:#f3d6a1}
+.business-bilingual{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.business-feature{padding-top:25px;margin-top:14px;border-top:1px solid #d9a94a40}
+.business-panel ul{padding-inline-start:25px;margin:0}
+.business-panel li{margin:5px 0}
+.business-section-title{text-align:center;margin:44px 0 26px;font:700 clamp(27px,3vw,38px)/1.5 "Cinzel Decorative",Georgia,serif;color:#f7e4bc}
+.business-section-title span{display:block;font-size:.85em}
+.business-product{display:grid;grid-template-columns:minmax(160px,.7fr) minmax(0,1.3fr);align-items:center;gap:clamp(24px,4vw,46px)}
+.business-product>img{display:block;width:100%;height:auto;max-height:500px;object-fit:contain;border-radius:6px}
+.business-product h3{margin:0 0 5px;font:700 clamp(25px,2.5vw,33px)/1.4 "Cinzel Decorative",Georgia,serif;color:#ffdc98}
+.business-product .business-product-type{color:#e8bd73;margin-bottom:14px}
+.business-product-copy>[lang="ar"]{padding-top:19px;margin-top:20px;border-top:1px solid #d9a94a40}
+.business-contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin:22px 0}
+.business-button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:12px 20px;min-height:50px;max-width:100%;border:1px solid #c59b55;border-radius:6px;background:#d9a94a;color:#201006;text-decoration:none;font:700 17px/1.5 Georgia,serif;overflow-wrap:anywhere}
+.business-button span{font-size:16px}
+.business-download{background:transparent;color:#f3d6a1}
+.business-button:hover{filter:brightness(1.15)}
+.business-main a:focus-visible{outline:2px solid #ffdc98;outline-offset:4px}
+.business-website{text-align:center;font-size:18px}
+.business-website a{color:#f3d6a1;text-underline-offset:4px}
+@media(max-width:700px){.business-bilingual,.business-product{grid-template-columns:1fr}.business-bilingual{gap:20px}.business-product>img{max-height:380px}.business-panel{padding:24px 21px}.business-contact-links{flex-direction:column}.business-button{width:100%}}
