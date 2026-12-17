@@ -20,7 +20,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-characters-no-text-tshirt/p1811386736",
       "image": "assets/apparel/treasure-island-cast-no-text.webp",
@@ -46,7 +46,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-characters-arabic-tshirt/p404930657",
       "image": "assets/apparel/treasure-island-cast-arabic.webp",
@@ -72,7 +72,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-gray-arabic-tshirt/p156882969",
       "image": "assets/apparel/treasure-island-gray-arabic.webp",
@@ -98,7 +98,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-gray-english-tshirt/p1946631452",
       "image": "assets/apparel/treasure-island-gray-english.webp",
@@ -124,7 +124,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-gray-no-text-tshirt/p1873799177",
       "image": "assets/apparel/treasure-island-gray-no-text.webp",
@@ -150,7 +150,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-silver-arabic-tshirt/p683367740",
       "image": "assets/apparel/treasure-island-silver-arabic.webp",
@@ -176,7 +176,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-silver-english-tshirt/p326262483",
       "image": "assets/apparel/treasure-island-silver-english.webp",
@@ -202,7 +202,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-treasure-island-silver-no-text-tshirt/p1669604518",
       "image": "assets/apparel/treasure-island-silver-no-text.webp",
@@ -228,7 +228,7 @@
         "Black",
         "White"
       ],
-      "price": 85,
+      "price": 120,
       "currency": "SAR",
       "url": "https://eshdhd.com/eyefeel-tsuzuku-tshirt/p766768534",
       "image": "assets/apparel/tsuzuku.webp",
@@ -270,7 +270,7 @@
         "12 years"
       ],
       "colors": [],
-      "price": 79,
+      "price": 99,
       "currency": "SAR",
       "url": "https://eshdhd.com/transformers-icecream/p1784001511",
       "image": "assets/apparel/transformers-icecream.webp",
@@ -278,5 +278,6 @@
       "sourceName": "Transformers Icecream",
       "sourceSku": "1784001511"
     }
-  ]
+  ],
+  "pricesCheckedOn": "2026-12-17"
 }
